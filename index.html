@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quinta Alanís – Tu Evento Perfecto</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- 🔧 Hoja de estilos separada -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav id="navbar">
+    <!-- 🔧 MODIFICA: Nombre del negocio -->
+    <div class="nav-logo">Quinta Alanís</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#eventos">Eventos</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto" class="nav-cta">Cotizar</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active"></div>
+      <div class="hero-slide"></div>
+      <div class="hero-slide"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <!-- 🔧 MODIFICA: Texto principal del hero -->
+      <div class="hero-eyebrow">Monterrey, Nuevo León</div>
+      <h1 class="hero-title">Tu evento, <span>perfectamente</span> celebrado</h1>
+      <p class="hero-desc">
+        Quinta Alanís es el espacio ideal para bodas, XV años, cumpleaños, reuniones empresariales y mucho más. Disfruta de amplias instalaciones, alberca y un ambiente inigualable.
+      </p>
+      <div class="hero-btns">
+        <a href="#contacto" class="btn-primary">Solicitar cotización</a>
+        <a href="#galeria" class="btn-outline">Ver galería</a>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots">
+      <span class="active" onclick="goToSlide(0)"></span>
+      <span onclick="goToSlide(1)"></span>
+      <span onclick="goToSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       QUIÉNES SOMOS
+  ============================================================ -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap reveal">
+          <!-- 🔧 MODIFICA: Foto de la sección "Nosotros" -->
+          <img src="img/Quinta1.jpg" alt="Quinta Alanís – Vista principal" />
+          <div class="about-badge">
+            <!-- 🔧 MODIFICA: Años de experiencia -->
+            <strong>+10</strong>
+            Años de<br>experiencia
+          </div>
+        </div>
+        <div class="reveal">
+          <p class="section-label">Quiénes somos</p>
+          <!-- 🔧 MODIFICA: Título y descripción -->
+          <h2 class="section-title">Un espacio para cada momento especial</h2>
+          <p class="section-desc" style="margin-bottom:1.5rem;">
+            En <strong>Quinta Alanís</strong> creemos que cada celebración merece un escenario extraordinario. Contamos con amplias instalaciones diseñadas para adaptarse a cualquier tipo de evento, ya sea íntimo o multitudinario. Nuestro compromiso es que tus recuerdos sean inolvidables.
+          </p>
+          <div class="about-features">
+            <!-- 🔧 MODIFICA: Características destacadas -->
+            <div class="about-feature">
+              <div class="about-feature-icon">🏊</div>
+              <div class="about-feature-text">
+                <h4>Alberca privada</h4>
+                <p>Perfecta para disfrutar en familia o con amigos en cualquier celebración.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">🌿</div>
+              <div class="about-feature-text">
+                <h4>Jardines amplios</h4>
+                <p>Espacios verdes perfectamente cuidados para decorar a tu gusto.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">🎉</div>
+              <div class="about-feature-text">
+                <h4>Apta para todo público</h4>
+                <p>Desde eventos infantiles hasta corporativos, nos adaptamos a ti.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EVENTOS Y SERVICIOS
+  ============================================================ -->
+  <section class="eventos" id="eventos">
+    <div class="container">
+      <div class="eventos-header reveal">
+        <p class="section-label">¿Qué celebras?</p>
+        <h2 class="section-title">Ideal para cualquier ocasión</h2>
+        <p class="section-desc">Desde la fiesta más íntima hasta el evento corporativo más grande, en Quinta Alanís tenemos el espacio perfecto para ti.</p>
+      </div>
+      <!-- 🔧 MODIFICA: Agrega, quita o edita tarjetas de eventos -->
+      <div class="eventos-grid">
+        <div class="evento-card reveal">
+          <div class="evento-icon">💍</div>
+          <h3>Bodas</h3>
+          <p>El escenario romántico que siempre soñaste para el día más especial de tu vida.</p>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">👑</div>
+          <h3>XV Años</h3>
+          <p>Celebra esta etapa única con elegancia, espacio y los mejores recuerdos.</p>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🎂</div>
+          <h3>Cumpleaños</h3>
+          <p>Festeja a lo grande con alberca, jardines y todo lo que necesitas para la fiesta perfecta.</p>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🏢</div>
+          <h3>Corporativos</h3>
+          <p>Reuniones de empresa, convivencias y team building en un ambiente exclusivo.</p>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🎓</div>
+          <h3>Graduaciones</h3>
+          <p>Celebra tu logro académico con familia y amigos en un lugar extraordinario.</p>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🌟</div>
+          <h3>Eventos especiales</h3>
+          <p>Bautizos, comuniones, aniversarios y cualquier celebración que merezca ser memorable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALERÍA
+  ============================================================ -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="galeria-header reveal">
+        <p class="section-label">Nuestras instalaciones</p>
+        <h2 class="section-title" style="color:white;">Conoce la quinta</h2>
+      </div>
+      <!-- 🔧 MODIFICA: Rutas de fotos de la galería -->
+      <div class="galeria-grid">
+        <div class="galeria-item grande">
+          <img src="img/Quinta.jpg" alt="Quinta Alanís – Jardín y alberca" />
+        </div>
+        <div class="galeria-item">
+          <img src="img/Quinta1.jpg" alt="Quinta Alanís – Área de alberca" />
+        </div>
+        <div class="galeria-item">
+          <img src="img/Quinta2.jpeg" alt="Quinta Alanís – Patio principal" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACTO
+  ============================================================ -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="contacto-grid">
+        <div class="reveal">
+          <p class="section-label">Contáctanos</p>
+          <h2 class="section-title">¿Listo para celebrar?</h2>
+          <p class="section-desc">Cuéntanos sobre tu evento y te preparamos una cotización sin costo ni compromiso. Estamos aquí para ayudarte a hacer realidad tu celebración.</p>
+          <div class="contacto-info">
+            <!-- 🔧 MODIFICA: Número y links de contacto -->
+            <div class="contacto-item">
+              <div class="contacto-item-icon">📱</div>
+              <div class="contacto-item-text">
+                <strong>WhatsApp / Teléfono</strong><br>
+                <a href="https://wa.me/528129163851" target="_blank">812 916 3851</a>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <div class="contacto-item-icon">📘</div>
+              <div class="contacto-item-text">
+                <strong>Facebook</strong><br>
+                <a href="https://www.facebook.com/QuintaAlanis" target="_blank">Quinta Alanís</a>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <div class="contacto-item-icon">📍</div>
+              <div class="contacto-item-text">
+                <strong>Ubicación</strong><br>
+                <a href="https://maps.app.goo.gl/ZQGpdvjKkFH6BbMW7" target="_blank">Ver en Google Maps</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <div class="reveal">
+          <div class="form-card">
+            <h3>Solicita tu cotización</h3>
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefono" placeholder="Ej: 81 2345 6789" />
+            </div>
+            <div class="form-group">
+              <label for="tipo">Tipo de evento</label>
+              <select id="tipo">
+                <option value="">Selecciona…</option>
+                <option>Boda</option>
+                <option>XV Años</option>
+                <option>Cumpleaños</option>
+                <option>Corporativo</option>
+                <option>Graduación</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fecha">Fecha tentativa</label>
+              <input type="date" id="fecha" />
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje (opcional)</label>
+              <textarea id="mensaje" placeholder="Número de invitados, detalles especiales…"></textarea>
+            </div>
+            <button class="form-btn" onclick="enviarWhatsApp()">Enviar por WhatsApp 🚀</button>
+            <div class="form-success" id="formSuccess">¡Mensaje enviado! Te contactaremos pronto 🎉</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔧 MODIFICA: Reemplaza el src del iframe con tu enlace de Google Maps embed -->
+      <div class="mapa-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3593.0708820791438!2d-100.4515!3d25.768222200000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDQ2JzA1LjYiTiAxMDDCsDI3JzA1LjQiVw!5e0!3m2!1ses-419!2smx!4v1781136524361!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación Quinta Alanís">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="footer-logo">Quinta Alanís</div>
+    <!-- 🔧 MODIFICA: Texto y links del footer -->
+    <p>Tu espacio ideal para celebrar cada momento especial · Monterrey, Nuevo León</p>
+    <p style="margin-top:0.5rem;">
+      <a href="https://wa.me/528129163851" target="_blank">812 916 3851</a> &nbsp;·&nbsp;
+      <a href="https://www.facebook.com/QuintaAlanis" target="_blank">Facebook</a>
+    </p>
+    <p style="margin-top:1rem; font-size:0.8rem; opacity:0.5;">© 2024 Quinta Alanís. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- BOTÓN WHATSAPP FLOTANTE -->
+  <!-- 🔧 MODIFICA: Número en el href -->
+  <a class="whatsapp-float" href="https://wa.me/528129163851" target="_blank" title="Escríbenos por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- 🔧 Archivo JavaScript separado – siempre al final del body -->
+  <script src="app.js"></script>
+</body>
+</html>
